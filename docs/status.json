@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:12:19Z",
+  "updated_at": "2026-12-05T18:26:48.954519+00:00",
   "movie": "Avengers: Doomsday",
   "release_date": "2026-12-17",
   "city": "Salem",
@@ -8,6 +8,7 @@
   "venues_checked": [],
   "bookings": [],
   "errors": [
-    "HTTPError: 403 Client Error: Forbidden for url: https://in.bookmyshow.com/salem/cinemas"
-  ]
+    "403 Client Error: Forbidden for url: https://in.bookmyshow.com/movies/salem/avengers-doomsday/buytickets/ET00526291/20261217?etCodes=ET00526291&language=tamil&refEventCode=ET00526291"
+  ],
+  "source": "https://in.bookmyshow.com/movies/salem/avengers-doomsday/buytickets/ET00526291/20261217?etCodes=ET00526291&language=tamil&refEventCode=ET00526291"
 }
