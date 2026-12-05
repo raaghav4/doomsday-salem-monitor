@@ -1,0 +1,13 @@
+{
+  "updated_at": "2026-12-05T17:51:33Z",
+  "movie": "Avengers: Doomsday",
+  "release_date": "2026-12-17",
+  "city": "Salem",
+  "status": "unknown",
+  "venues_discovered": 0,
+  "venues_checked": [],
+  "bookings": [],
+  "errors": [
+    "HTTPError: 403 Client Error: Forbidden for url: https://in.bookmyshow.com/salem/cinemas"
+  ]
+}
